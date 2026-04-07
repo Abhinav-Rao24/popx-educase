@@ -1,0 +1,107 @@
+.account-page {
+  background-color: var(--color-bg-page);
+  animation: fadeUp 0.4s ease both;
+}
+
+/* ---- Header ---- */
+.account-header {
+  background-color: var(--color-bg-white);
+  padding: 18px 24px 16px;
+  border-bottom: 1px solid #EBEBEB;
+}
+
+.account-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text-dark);
+  letter-spacing: 0.1px;
+}
+
+/* ---- Top Card Section ---- */
+.account-top {
+  background-color: var(--color-bg-white);
+  padding: 20px 24px 20px;
+}
+
+.profile-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+/* ---- Avatar ---- */
+.avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.avatar-image {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+.avatar-badge {
+  position: absolute;
+  bottom: 2px;
+  right: 2px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-bg-white);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.avatar-badge:hover {
+  transform: scale(1.1);
+}
+
+/* ---- Profile Info ---- */
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.profile-name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+.profile-email {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+/* ---- Bio ---- */
+.profile-bio {
+  font-size: 13px;
+  color: var(--color-text-medium);
+  line-height: 1.65;
+}
+
+/* ---- Body ---- */
+.account-body {
+  flex: 1;
+  background-color: var(--color-bg-page);
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
